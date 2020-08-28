@@ -13,28 +13,18 @@ CSS classes are meant to associate markup with styles in a stylesheet.
 
 ```css
 /* Block or Modifier must be present */
-.prefix[Block][_element][--modifier]
+.prefix[-camelBlock][_camelElement][--camelModifier]
 ```
 
 * Block or Modifier must be present.
 * Helper classes should not be limited to a specific block or element.
 
-
-_examples:_
-
-```css
-/* Prefix: "pds", Block: "Foobar" */
-.pdsFoobar
-
-/* Prefix: "pds", Block: "Foobar", Element: "wizbang" */
-.pdsFoobar_wizbang
-
-/* Prefix: "pds", Block: "Foobar", Element: "wizbang", Modifier: "fizzbuzz" */
-.pdsFoobar_wizbang--fizzbuzz
-
-/* Helper Class */
-.pds--visuallyHidden
-```
+Example | Prefix | Block | Element | Modifier
+------- | ----- | ----- | ----- | -----
+`.pds-fooBar` | pds | fooBar | | 
+`.pds-fooBar_wizzBang` | pds | fooBar | wizzBang |
+`.pds-fooBar_wizzBang--fizzBuzz` | pds | fooBar | wizzBang | fizzBuzz
+`.pds--visuallyHidden` | pds | |  | visuallyHidden
 
 
 ## Custom Attributes
@@ -47,17 +37,14 @@ Custom attributes are required to communicate logical state of an element/compon
 Custom Attributes should adhere to the following format:
 
 ```css
-[prefix-state-name]
+[prefix-state]
 ```
-
-_examples:_
-
-```css
-[pds-invalid] /* custom logical state */
-[pds-dirty]
-[pds-touched]
-[pds-changed]
-```
+Example         | Prefix | State
+--------------- | ------ | -----
+`[pds-invalid]` | pds    | invalid
+`[pds-dirty]`   | pds    | dirty
+`[pds-touched]` | pds    | touched
+`[pds-changed]` | pds    | changed
 
 
 ## Custom Elements
@@ -94,17 +81,14 @@ _FORMAT_:
 --prefix[-camelElement]-camelProperty[--camelModifier]
 ```
 
-_EXAMPLES:_
+Example                               | Element    | Property           | Modifier
+------------------------------------- | ---------- | ------------------ | -----
+`--pds-borderRadius`                  |            | `border-radius`    | 
+`--pds-textInput-backgroundColor`     | text input | `background-color` | 
+`--pds-textInput-color`               | text input | `color`            |
+`--pds-textInput-boxShadow`           | text input | `box-shadow`       |
+`--pds-textInput-boxShadow--disabled` | text input | `box-shadow`       | `:disabled`
 
-```css
-:root {
-  --pds-borderRadius: 2px; /* global `border-radius` value */
-  --pds-textInput-backgroundColor: white; /* default `background-color` for a text input */
-  --pds-textInput-color: black; /* default `color` for a text input */
-  --pds-textInput-boxShadow: inset 0 3px 4px 0 gray; /* default `box-shadow` */
-  --pds-textInput-boxShadow--disabled: none; /* disabled `box-shadow` */
-}
-```
 
 _PARTS:_
 
