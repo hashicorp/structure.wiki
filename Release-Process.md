@@ -1,13 +1,10 @@
-
-
-### Prerequisites
-
+## Prerequisites
 
 ### Yarn v2
 This project is configured to make use of Yarn v2 functionality.  Any `yarn` command run within the project directory will automatically use v2 (included in the repo), so there's no need to install it globally (unless you really want to).
 
 
-#### NPM User Account
+### NPM User Account
 An NPM account is necessary to be able to publish packages to the public NPM registry.
 
 1. Create an [NPM account](https://www.npmjs.com/signup)
@@ -18,7 +15,7 @@ An NPM account is necessary to be able to publish packages to the public NPM reg
 _\***NOTE:** You may continue with remaining prerequisites, but you won't be able to publish anything in the `@hashicorp/*` scope until you've been added as a member to the `@hashicorp` org._
 
 
-#### NPM Authentication (via Yarn)
+### NPM Authentication
 You will need to login to NPM via yarn in order to publish packages to the public NPM registry.
 
 1. In a terminal: `cd` to the root of the project directory
