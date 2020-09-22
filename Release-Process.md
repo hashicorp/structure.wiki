@@ -29,10 +29,11 @@ npmRegistries:
     npmAuthToken: <TOKEN>
 ```
 
-**WARNING:** If `yarn npm whoami` does not run successfully, **STOP** and contact a core developer!
-
 
 ## Releasing to NPM
+
+**WARNING:** If `yarn npm whoami` does not run successfully, **STOP** and contact a core developer for help!
+
 ### 0: Stop all local processes
 Stop all `yarn start` and `yarn storybook` commands.
 
