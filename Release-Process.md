@@ -38,4 +38,4 @@ npmRegistries:
 Stop all `yarn start` and `yarn storybook` commands.
 
 ### 1: ...
-TODO: figure out the release process and document it here
+TODO: figure out the release process and document it here.  See https://yarnpkg.com/features/release-workflow for inspiration/guidance.
