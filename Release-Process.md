@@ -35,7 +35,52 @@ npmRegistries:
 **WARNING:** If `yarn npm whoami` does not run successfully, **STOP** and contact a core developer for help!
 
 ### 0: Stop all local processes
-Stop all `yarn start` and `yarn storybook` commands.
+Stop all `yarn` commands.  This will ensure that we don't accidentally update assets as we're trying to publish them.
 
-### 1: ...
-TODO: figure out the release process and document it here.  See https://yarnpkg.com/features/release-workflow for inspiration/guidance.
+
+### 1. Create Release Branch
+Given that the release process will automatically update certain files in the working directory, we want to make sure those changes are isolated to a feature branch, so that the updates can be merged into `master` via the PR process.
+
+The name of this branch doesn't matter, but it does need to be based off the latest `master`.
+
+A good naming convention to follow is `release/{VERSION}` (e.g., `release/v0.1.0`)
+
+```
+git checkout master
+git pull
+git checkout -t -b {BRANCH_NAME}
+```
+
+
+### 2: Check Package Versions
+Given that the Yarn 2 "version" plugin allows for deferred versioning, we'll need to check that all package version update strategies have been accounted for.
+
+Run the following command and follow the prompts, to set versioning strategies for each package:
+
+```
+yarn version check --interactive
+```
+
+
+### 3. Apply Version Changes
+The Yarn 2 "version" plugin automatically keeps dependency versions up-to-date for monorepo packages that rely on other packages within the monorepo.  To do so, run the following command to update versions of all monorepo packages that require a version bump:
+
+```
+yarn version apply
+```
+\*I'm not sure if this can be run in the _project_ root or if you have to run it in the _package_ root.
+
+
+### 4. Publish Packages
+Navigate to each package directory that you wish to publish and run the following command:
+
+```
+yarn npm publish
+```
+
+If successful, you should be able to view the latest information on [npmjs.com](https://www.npmjs.com/) or via the `npm view <package>` command.
+
+
+
+# Resources
+* [Yarn 2 Release Workflow](https://yarnpkg.com/features/release-workflow)
