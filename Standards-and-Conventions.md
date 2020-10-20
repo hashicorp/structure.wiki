@@ -25,16 +25,15 @@ See [[Stylesheet Conventions | Stylesheet-Conventions]] for more details.
     * Avoid introducing backward-incompatible changes to exposed members.
 
 
+### Component Modules
 ```bash
-pds/
+components/
   foo/
     __config.scss # private interface
-    _partial.scss # isolated partial (best consumed within the module)
-    index.scss    # module entry point
+    _partial.scss # partial
+    index.scss    # entry point
     utils.scss    # public interface
-    reset.scss    # shared partial
-    submodule/
-      # ... (wash, rinse, repeat)
+    reset.scss    # shared stylesheet
 ```
 
 Item              | Access  | Example          | Consumption
