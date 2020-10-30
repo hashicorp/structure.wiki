@@ -68,7 +68,7 @@ The Yarn 2 "version" plugin automatically keeps dependency versions up-to-date f
 ```
 yarn version apply
 ```
-\*I'm not sure if this can be run in the _project_ root or if you have to run it in the _package_ root.
+\*This must be run in the _package_ root to update the version in `package.json`.
 
 
 ### 4. Publish Packages
