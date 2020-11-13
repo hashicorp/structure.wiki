@@ -9,7 +9,7 @@
 ## Class Names
 CSS classes are meant to associate markup with styles in a stylesheet.
 
-* Avoid using CSS classes to communicate logical state (if JS is required to update element attributes, it's likely a logical state)
+**NOTE:** Avoid using CSS classes to communicate logical state (if JS is required to update element attributes, it's likely a logical state)
 
 ```css
 /* Block or Modifier must be present */
@@ -26,6 +26,9 @@ Example | Prefix | Block | Element | Modifier
 `.pds-fooBar_wizzBang--fizzBuzz` | pds | fooBar | wizzBang | fizzBuzz
 `.pds--visuallyHidden` | pds | |  | visuallyHidden
 
+The reason for this convention is to avoid confusion with custom element names, which follow strict kebab-case naming based on [w3c specs](https://html.spec.whatwg.org/multipage/custom-elements.html#valid-custom-element-name).  Otherwise, `.pds-foo-bar` (class name) could easily be confused with `pds-foo-bar` (custom element) when viewing stylesheets. (If a developer can have trouble with a missing/extra semicolon, then it's likely that they'd have trouble with a leading period, too.)
+
+(Note: we _currently_ don't use custom elements, but this convention supports the possibility.)
 
 ## Custom Attributes
 
