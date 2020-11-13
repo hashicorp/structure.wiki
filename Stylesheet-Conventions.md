@@ -25,8 +25,8 @@ Example                 | Prefix | Block  | Element  | Modifier       | Note
 ----------------------- | ------ | ------ | -------- | -------------- | -----
 `.pds-fooBar`           | pds    | fooBar |          |                |
 `.pds-fooBar__aThing`   | pds    | fooBar | aThing   |                | 
-`.pds-fooBar--blah`     | pds    | fooBar |          | blah           | block/component modifier (a.k.a. "variant")
-`.pds--visuallyHidden`  | pds    |        |          | visuallyHidden | global modifier class (a.k.a. "helper class")
+`.pds-fooBar--blah`     | pds    | fooBar |          | blah           | block modifier / "variant"
+`.pds--visuallyHidden`  | pds    |        |          | visuallyHidden | global modifier / "helper class"
 
 The reason for this convention is to avoid confusion with custom element names, which follow strict kebab-case naming based on [w3c specs](https://html.spec.whatwg.org/multipage/custom-elements.html#valid-custom-element-name).  Otherwise, `.pds-foo-bar` (class name) could easily be confused with `pds-foo-bar` (custom element) when viewing stylesheets. (If a developer can have trouble with a missing/extra semicolon, then it's likely that they'd have trouble with a leading period, too.)
 
