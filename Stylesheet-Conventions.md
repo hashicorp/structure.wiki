@@ -21,12 +21,12 @@ CSS classes are meant to associate markup with styles in a stylesheet.
     * Modifier
 * Helper classes should not be limited to a specific block or element.
 
-Example                  | Prefix | Block  | Element  | Modifier       | Note
------------------------- | ------ | ------ | -------- | -------------- | -----
-`.pds-fooBar`            | pds    | fooBar |          |                |
-`.pds-fooBar__wizzBang`  | pds    | fooBar | wizzBang |                | 
-`.pds-fooBar--fizzBuzz`  | pds    | fooBar |          | fizzBuzz       | block/component modifier (a.k.a. "variant")
-`.pds--visuallyHidden`   | pds    |        |          | visuallyHidden | global modifier class (a.k.a. "helper class")
+Example                 | Prefix | Block  | Element  | Modifier       | Note
+----------------------- | ------ | ------ | -------- | -------------- | -----
+`.pds-fooBar`           | pds    | fooBar |          |                |
+`.pds-fooBar__aThing`   | pds    | fooBar | aThing   |                | 
+`.pds-fooBar--blah`     | pds    | fooBar |          | blah           | block/component modifier (a.k.a. "variant")
+`.pds--visuallyHidden`  | pds    |        |          | visuallyHidden | global modifier class (a.k.a. "helper class")
 
 The reason for this convention is to avoid confusion with custom element names, which follow strict kebab-case naming based on [w3c specs](https://html.spec.whatwg.org/multipage/custom-elements.html#valid-custom-element-name).  Otherwise, `.pds-foo-bar` (class name) could easily be confused with `pds-foo-bar` (custom element) when viewing stylesheets. (If a developer can have trouble with a missing/extra semicolon, then it's likely that they'd have trouble with a leading period, too.)
 
