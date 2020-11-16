@@ -3,13 +3,13 @@
 
 ## Naming
 
-member          | format
---------------- | ------
-variable        | `lower_snake_case`
-constant        | `ALL_CAPS_SNAKE_CASE`
-function/method | `lowerCamelCase` | `function doSomething () { ... }`, `{ doSomething: function () { ... } }`
-class/module    | `UpperCamelCase` | `import Foo from 'foo';`, `class Bar extends Foo {}`
-private member  | `_*` | `_private_var`, `_privateFunction`, `{ _privateMethod: () => { ... } }`
+member            | format
+----------------- | ------
+variable          | `lower_snake_case`
+constant          | `ALL_CAPS_SNAKE_CASE`
+function/method   | `lowerCamelCase`
+class/module      | `UpperCamelCase`
+"private" member  | `_*` (objects only)
 
 
 ### Variable and Property Names
@@ -35,8 +35,12 @@ let BASE_URL = 'https://example.com'
 
 ### Function Names
 **Format:** `lowerCamelCase`
+
 * reduces confusion with variable names
 * recommend using a `verbNoun` format to communicate action
+    * `doSomething`
+    * `getValue`
+    * `calculateArea`
 
 ```javascript
 let circle = {
