@@ -70,18 +70,6 @@ The underscore prefix is useful for partials, however `@use 'config'` doesn't co
 
 
 
-## JavaScript
-
-[TODO: break up into separate sections or separate page]
-
-type            | format
---------------- | ---------------------
-variable        | `lower_snake_case`
-constant        | `ALL_CAPS_SNAKE_CASE`
-function/method | `lowerCamelCase` (e.g., `function doSomething () { ... }`, `{ doSomething: function () { ... } }`)
-class/module    | `UpperCamelCase` (e.g., `import Foo from 'foo';`, `class Bar extends Foo {}`)
-private member  | `_*` (e.g., `_private_var`, `_privateFunction`, `{ _privateMethod: () => { ... } }`)
-
 
 ## Storybook Sources
 
