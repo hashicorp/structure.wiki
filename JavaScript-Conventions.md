@@ -1,5 +1,5 @@
-# JavaScript Conventions
-
+* [Naming](#naming)
+* [YUIDoc](#yuidoc)
 
 ## Naming
 
